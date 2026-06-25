@@ -1,0 +1,605 @@
+:root{
+    --primary-red:#d92528;
+    --primary-green:#18b52a;
+    --primary-yellow:#f5da11;
+    --white:#ffffff;
+    --black:#222222;
+}
+
+/* hero section */
+/*==================================
+ABOUT HERO
+===================================*/
+
+.about-hero{
+    background:var(--primary-red);
+    padding:70px 0;
+    overflow:hidden;
+}
+
+/*==================================
+TOP CONTENT
+===================================*/
+
+.about-hero-header{
+    text-align:center;
+    max-width:850px;
+    margin:0 auto 45px;
+}
+
+.about-hero-tag{
+    display:inline-block;
+    background:var(--primary-yellow);
+    color:var(--black);
+    padding:8px 20px;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.about-hero-title{
+    color:var(--white);
+    font-size:42px;
+    font-weight:800;
+    line-height:1.3;
+    margin-bottom:15px;
+}
+
+.about-hero-text{
+    color:rgba(255,255,255,.9);
+    font-size:16px;
+    line-height:1.8;
+    margin:0;
+}
+
+/*==================================
+BOTTOM AREA
+===================================*/
+
+.hero-bottom-row{
+    margin-top:10px;
+}
+
+/*==================================
+HIGHLIGHT CARDS
+===================================*/
+
+.about-highlight-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.highlight-card{
+    background:rgba(241, 65, 65, 0.12);
+    border:1px solid rgba(255,255,255,.18);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:22px;
+    transition:.3s ease;
+}
+
+.highlight-card:hover{
+    transform:translateY(-5px);
+}
+
+.highlight-card h3{
+    font-size:34px;
+    font-weight:800;
+    color:var(--primary-yellow);
+    margin:0;
+}
+
+.highlight-card p{
+    margin:8px 0 0;
+    color:var(--white);
+    font-size:15px;
+    font-weight:600;
+}
+
+/*==================================
+IMAGE
+===================================*/
+
+.about-hero-image{
+    text-align:center;
+}
+
+.about-hero-image img{
+    width:100%;
+    height:260px;
+    max-width:380px;
+    margin:auto;
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/*==================================
+TABLET
+===================================*/
+
+@media(max-width:991px){
+
+    .about-hero{
+        padding:60px 0;
+    }
+
+    .about-hero-title{
+        font-size:34px;
+    }
+
+    .about-hero-image{
+        margin-top:35px;
+    }
+}
+
+/*==================================
+MOBILE
+===================================*/
+
+@media(max-width:767px){
+
+    .about-hero{
+        padding:50px 0;
+    }
+
+    .about-hero-title{
+        font-size:28px;
+    }
+
+    .about-hero-text{
+        font-size:15px;
+    }
+
+    .about-highlight-grid{
+        grid-template-columns:1fr;
+    }
+
+    .highlight-card{
+        padding:20px;
+    }
+
+    .highlight-card h3{
+        font-size:28px;
+    }
+
+    .about-hero-image img{
+        max-width:280px;
+    }
+}
+
+
+
+/*==============================
+COMPANY INTRO
+==============================*/
+
+.company-intro{
+    padding:70px 0;
+    background:var(--white);
+}
+
+.company-intro-image img{
+    width:100%;
+    border-radius:15px;
+}
+
+.company-intro-content{
+    padding-left:30px;
+}
+
+.company-tag{
+    display:inline-block;
+    background:var(--primary-yellow);
+    color:var(--black);
+    font-size:14px;
+    font-weight:700;
+    padding:8px 18px;
+    border-radius:30px;
+    margin-bottom:15px;
+}
+
+.company-intro-content h2{
+    font-size:38px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:18px;
+}
+
+.company-intro-content p{
+    font-size:16px;
+    line-height:1.9;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.company-btn{
+    display:inline-block;
+    background:var(--primary-red);
+    color:var(--white);
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.company-btn:hover{
+    background:var(--primary-yellow);
+    color:var(--black);
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:991px){
+
+    .company-intro-content{
+        padding-left:0;
+        margin-top:30px;
+    }
+
+    .company-intro-content h2{
+        font-size:30px;
+    }
+}
+
+@media(max-width:767px){
+
+    .company-intro{
+        padding:50px 0;
+    }
+
+    .company-intro-content h2{
+        font-size:26px;
+    }
+
+    .company-intro-content p{
+        font-size:15px;
+    }
+}
+
+
+/* section 2 */
+/*==============================
+WHY CHOOSE SRI KRISHNA XEROX
+==============================*/
+
+.why-choose-skx{
+    padding:70px 0;
+    background:var(--white);
+}
+
+.why-choose-header{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.why-tag{
+    display:inline-block;
+    background:var(--primary-yellow);
+    color:var(--black);
+    font-size:14px;
+    font-weight:700;
+    padding:8px 18px;
+    border-radius:30px;
+    margin-bottom:15px;
+}
+
+.why-choose-header h2{
+    font-size:38px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:15px;
+}
+
+.why-choose-header p{
+    max-width:650px;
+    margin:auto;
+    font-size:16px;
+    color:#555;
+    line-height:1.8;
+}
+
+.why-box{
+    background:var(--white);
+    border:2px solid #eee;
+    border-radius:16px;
+    padding:30px 22px;
+    text-align:center;
+    transition:0.3s ease;
+    height:100%;
+}
+
+.why-box:hover{
+    border-color:var(--primary-red);
+    transform:translateY(-5px);
+}
+
+.why-icon{
+    width:70px;
+    height:70px;
+    background:var(--primary-red);
+    color:var(--white);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    margin:0 auto 20px;
+}
+
+.why-box h4{
+    font-size:22px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:12px;
+}
+
+.why-box p{
+    font-size:15px;
+    color:#666;
+    line-height:1.8;
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:991px){
+
+    .why-choose-header h2{
+        font-size:30px;
+    }
+}
+
+@media(max-width:767px){
+
+    .why-choose-skx{
+        padding:50px 0;
+    }
+
+    .why-choose-header h2{
+        font-size:26px;
+    }
+
+    .why-choose-header p{
+        font-size:15px;
+    }
+
+    .why-box{
+        padding:25px 18px;
+    }
+
+    .why-box h4{
+        font-size:20px;
+    }
+}
+
+/* section 3 */
+/*==============================
+CUSTOMER SATISFACTION
+==============================*/
+
+.customer-satisfaction{
+    padding:70px 0;
+    background:var(--white);
+}
+
+.customer-content{
+    padding-right:30px;
+}
+
+.customer-tag{
+    display:inline-block;
+    background:var(--primary-yellow);
+    color:var(--black);
+    font-size:14px;
+    font-weight:700;
+    padding:8px 18px;
+    border-radius:30px;
+    margin-bottom:15px;
+}
+
+.customer-content h2{
+    font-size:38px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:18px;
+}
+
+.customer-content p{
+    font-size:16px;
+    line-height:1.9;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.customer-stats{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    background:#fff7f7;
+    border-left:4px solid var(--primary-red);
+    padding:18px 22px;
+    border-radius:12px;
+    min-width:180px;
+}
+
+.stat-box h3{
+    font-size:28px;
+    font-weight:700;
+    color:var(--primary-red);
+    margin-bottom:5px;
+}
+
+.stat-box span{
+    font-size:15px;
+    color:#555;
+}
+
+.customer-image img{
+    width:100%;
+    border-radius:16px;
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:991px){
+
+    .customer-content{
+        padding-right:0;
+        margin-bottom:30px;
+    }
+
+    .customer-content h2{
+        font-size:30px;
+    }
+}
+
+@media(max-width:767px){
+
+    .customer-satisfaction{
+        padding:50px 0;
+    }
+
+    .customer-content h2{
+        font-size:26px;
+    }
+
+    .customer-content p{
+        font-size:15px;
+    }
+
+    .customer-stats{
+        flex-direction:column;
+    }
+
+    .stat-box{
+        width:100%;
+    }
+}
+
+/* section 4 */
+/*==============================
+SERVICE HIGHLIGHTS
+==============================*/
+
+.service-highlights{
+    padding:70px 0;
+    background:var(--white);
+}
+
+.service-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.service-tag{
+    display:inline-block;
+    background:var(--primary-yellow);
+    color:var(--black);
+    font-size:14px;
+    font-weight:700;
+    padding:8px 18px;
+    border-radius:30px;
+    margin-bottom:15px;
+}
+
+.service-header h2{
+    font-size:38px;
+    font-weight:700;
+    color:var(--black);
+}
+
+.service-box{
+    background:var(--white);
+    border:2px solid #eee;
+    border-radius:15px;
+    padding:28px 22px;
+    text-align:center;
+    transition:0.3s ease;
+    height:100%;
+}
+
+.service-box:hover{
+    border-color:var(--primary-red);
+    transform:translateY(-5px);
+}
+
+.service-icon{
+    width:70px;
+    height:70px;
+    background:var(--primary-red);
+    color:var(--white);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    margin:0 auto 20px;
+}
+
+.service-box h4{
+    font-size:22px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:12px;
+}
+
+.service-box p{
+    font-size:15px;
+    color:#666;
+    line-height:1.8;
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:991px){
+
+    .service-header h2{
+        font-size:30px;
+    }
+}
+
+@media(max-width:767px){
+
+    .service-highlights{
+        padding:50px 0;
+    }
+
+    .service-header h2{
+        font-size:26px;
+    }
+
+    .service-box{
+        padding:24px 18px;
+    }
+
+    .service-box h4{
+        font-size:20px;
+    }
+}

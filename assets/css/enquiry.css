@@ -1,0 +1,299 @@
+
+/* =========================
+ROOT COLORS
+========================= */
+:root{
+    --primary-red:#d92528;
+    --primary-green:#18b52a;
+    --primary-yellow:#f5da11;
+    --black:#1f1f1f;
+    --white:#ffffff;
+    --text:#555555;
+    --border:#ececec;
+    --light:#f7f7f7;
+}
+
+
+/* =========================
+BODY
+========================= */
+body{
+    background:#f6f6f6;
+    overflow-x:hidden;
+}
+
+
+/* =========================
+CENTER WRAPPER
+========================= */
+.contact-center-wrapper{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    padding:80px 20px;
+    overflow:hidden;
+}
+
+
+/* =========================
+LEFT PEEKING IMAGE
+========================= */
+.left-peek-image{
+    position:absolute;
+    left:8%;
+    top:50%;
+
+    transform:translateY(-50%);
+    z-index:1;
+
+    animation:peekFloat 4s ease-in-out infinite;
+}
+
+
+/* IMAGE */
+.left-peek-image img{
+    width:360px;
+    max-width:100%;
+    opacity:.95;
+    pointer-events:none;
+
+    transform:rotate(-8deg);
+
+    filter:
+    drop-shadow(0 15px 30px rgba(0,0,0,.15));
+}
+
+
+/* =========================
+FORM BOX
+========================= */
+.contact-form-box{
+    position:relative;
+    z-index:5;
+
+    width:100%;
+    max-width:650px;
+
+    background:rgba(255,255,255,.96);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+    border-radius:18px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+}
+
+
+/* =========================
+TITLE
+========================= */
+.contact-form-box h3{
+    font-size:28px;
+    font-weight:700;
+    color:var(--black);
+    margin-bottom:30px;
+    text-align:center;
+    position:relative;
+}
+
+
+/* UNDERLINE */
+.contact-form-box h3::after{
+    content:"";
+    width:70px;
+    height:3px;
+    background:var(--primary-red);
+
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-10px;
+
+    border-radius:20px;
+}
+
+
+/* =========================
+INPUTS
+========================= */
+.contact-form-box input,
+.contact-form-box select,
+.contact-form-box textarea{
+    width:100%;
+    border:1px solid var(--border);
+    border-radius:12px;
+
+    background:#ffe8e8;
+
+    padding:15px 18px;
+    margin-bottom:18px;
+
+    font-size:15px;
+    color:var(--black);
+
+    outline:none;
+    transition:.3s ease;
+}
+
+
+/* FOCUS */
+.contact-form-box input:focus,
+.contact-form-box select:focus,
+.contact-form-box textarea:focus{
+    border-color:var(--primary-red);
+    background:var(--white);
+
+    box-shadow:
+    0 0 0 4px rgba(217,37,40,.12);
+}
+
+
+/* TEXTAREA */
+.contact-form-box textarea{
+    resize:none;
+}
+
+
+/* =========================
+BUTTON
+========================= */
+.contact-btn{
+    width:100%;
+
+    border:none;
+    border-radius:12px;
+
+    background:var(--primary-red);
+    color:var(--white);
+
+    padding:15px;
+
+    font-size:16px;
+    font-weight:700;
+
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+
+.contact-btn:hover{
+    background:var(--primary-green);
+    transform:translateY(-2px);
+}
+
+
+/* =========================
+ANIMATION
+etti paakura mathiri
+========================= */
+@keyframes peekFloat{
+
+    0%{
+        transform:
+        translateY(-50%)
+        translateX(0px);
+    }
+
+    25%{
+        transform:
+        translateY(calc(-50% - 10px))
+        translateX(8px);
+    }
+
+    50%{
+        transform:
+        translateY(-50%)
+        translateX(16px);
+    }
+
+    75%{
+        transform:
+        translateY(calc(-50% + 10px))
+        translateX(8px);
+    }
+
+    100%{
+        transform:
+        translateY(-50%)
+        translateX(0px);
+    }
+}
+
+
+/* =========================
+TABLET
+========================= */
+@media(max-width:991px){
+
+    .left-peek-image{
+        left:-40px;
+    }
+
+    .left-peek-image img{
+        width:240px;
+        opacity:.18;
+    }
+
+    .contact-form-box{
+        max-width:620px;
+        padding:32px;
+    }
+}
+
+
+/* =========================
+MOBILE
+========================= */
+@media(max-width:767px){
+
+    .contact-center-wrapper{
+        padding:60px 15px;
+    }
+
+    .left-peek-image{
+        left:-60px;
+        top:20%;
+    }
+
+    .left-peek-image img{
+        width:170px;
+        opacity:.12;
+    }
+
+    .contact-form-box{
+        padding:25px;
+        border-radius:16px;
+    }
+
+    .contact-form-box h3{
+        font-size:24px;
+    }
+
+    .contact-btn{
+        width:100%;
+    }
+}
+
+
+/* =========================
+SMALL MOBILE
+========================= */
+@media(max-width:480px){
+
+    .left-peek-image{
+        display:none;
+    }
+
+    .contact-form-box{
+        padding:20px;
+    }
+
+    .contact-form-box h3{
+        font-size:22px;
+    }
+}
+
